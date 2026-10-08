@@ -1,0 +1,16 @@
+name = "firefox-vpn-auth-relay"
+main = "src/index.js"
+compatibility_date = "2026-10-08"
+workers_dev = true
+preview_urls = false
+
+[placement]
+region = "aws:us-east-1"
+
+[observability]
+enabled = false
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "157100801"
+simple = { limit = 30, period = 60 }
