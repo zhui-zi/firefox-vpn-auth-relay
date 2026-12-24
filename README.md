@@ -43,4 +43,4 @@ The relay covers the Guardian APIs. Android account-token acquisition, server-li
 
 ## License
 
-[MITNC-1.0](LICENSE). This project is independent of Mozilla and Cloudflare.
+MIT. This project is independent of Mozilla and Cloudflare.

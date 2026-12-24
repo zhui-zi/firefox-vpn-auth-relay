@@ -2,7 +2,7 @@
   "name": "firefox-vpn-auth-relay",
   "version": "1.0.0",
   "description": "Cloudflare Worker relay for Firefox Android built-in VPN authentication",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
